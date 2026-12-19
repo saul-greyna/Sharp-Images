@@ -104,9 +104,10 @@ async function convertImages() {
         try {
             await sharp(origen)
                 .resize(ANCHO, ALTO, {
-                    position: 'stretch',    
+                    fit: 'fill'    
                 })
                 .webp({
+                    // Calidad minima para pasar pruebas en Lighthouse
                     quality: 80,
                 })
                 .toFile(destino);
