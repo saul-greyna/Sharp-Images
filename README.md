@@ -215,6 +215,15 @@ Edita `index.js` para ajustar el comportamiento:
 
 ---
 
+## Desarrollo con Docker
+
+```bash
+# Convierte images/ -> webp/ y termina
+docker compose run --rm app
+```
+
+La imagen `node:24-bookworm-slim` instala las dependencias la primera vez. Los archivos convertidos quedan en el bind mount del repositorio.
+
 ## Contribución
 
 Las contribuciones son bienvenidas. Para cambios grandes, por favor abre un issue primero.
